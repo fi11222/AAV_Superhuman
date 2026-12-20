@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title type="main" xml:id="Superhuman_EN_01">SUPERHUMAN</title>
         <title type="sub">Against the Übermensch: Sacred Thermodynamics, Fictional Founders, and the Modern Idolatry of the Neighbor</title>
-        <author xml:id="REIMEN_Nicolas">Nicolas Reimen</author>
+        <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
       </titleStmt>
       <publicationStmt>
         <date>2026-12-19</date>

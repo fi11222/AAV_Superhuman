@@ -15,26 +15,24 @@
 
 #show heading.where(level: 1): it => [
   #v(1.6em, weak: true)
-  #text(size: 16pt, weight: "bold", fill: accent)[#it]
-  #v(0.2em, weak: true)
-  #line(length: 100%, stroke: 0.5pt + q-border)
+  #text(size: 14pt, weight: "bold", fill: accent)[#it]
   #v(0.9em, weak: true)
 ]
 #show heading.where(level: 2): it => [
   #v(1.4em, weak: true)
-  #text(size: 14pt, weight: "bold", fill: accent)[#it]
+  #text(size: 12pt, weight: "bold", style: "italic", fill: accent)[#it.body]
   #v(1.3em, weak: true)
 ]
 #show heading.where(level: 3): it => [
   #v(1.4em, weak: true)
-  #text(size: 12pt, weight: "regular", fill: accent)[#it]
+  #text(size: 12pt, weight: "regular", style: "normal", fill: accent)[#it.body]
   #v(1em, weak: true)
 ]
 #show heading.where(level: 4): it => [
   #v(1.6em, weak: true)
   #line(length: 35%, stroke: 0.6pt + q-border)
   #v(0.5em, weak: true)
-  #text(size: 11pt, weight: "bold", fill: accent)[#it]
+  #text(size: 12pt, weight: "regular", style: "normal", fill: accent)[#it.body]
   #v(0.7em, weak: true)
 ]
 

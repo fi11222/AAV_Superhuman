@@ -2895,6 +2895,39 @@ def _typst_cit(node):
     )
 
 
+def _typst_epigraph(node):
+    """Render an <epigraph> (an incipit: <cit><quote/><bibl/></cit>, or a bare
+    <quote>/<p> with an optional <bibl>) as an italic block indented 8em from
+    the left, its attribution right-aligned below it after an em dash."""
+    holder = node.find(f"{_TEI_FMT}cit")
+    if holder is None:
+        holder = node
+    body_parts = []
+    for el in holder:
+        if _local(el) in ("quote", "p"):
+            content = _inline(el).strip()
+            if content:
+                body_parts.append(_mark(el, content))
+    if not body_parts:
+        return None
+    body = "#parbreak()".join(body_parts)
+    bibl_el = holder.find(f"{_TEI_FMT}bibl")
+    attribution = ""
+    if bibl_el is not None:
+        bibl_content = _inline(bibl_el).strip()
+        if bibl_content:
+            attribution = (
+                "\n  #v(0.5em)\n"
+                f'  #align(right, text(style: "normal")[— {_mark(bibl_el, bibl_content)}])'
+            )
+    return (
+        "#block(inset: (left: 8em, y: 1em), width: 100%)[\n"
+        f'  #align(left, text(style: "italic")[{body}])'
+        f"{attribution}\n"
+        "]"
+    )
+
+
 _ITEM_BLOCK_TAGS = {"head", "p", "list", "table", "figure"}
 
 
@@ -2977,6 +3010,9 @@ def _block_el(node, heading_level=3):
     if t == "cit":
         return _typst_cit(node)
 
+    if t == "epigraph":
+        return _typst_epigraph(node)
+
     if t == "div":
         dtype = node.get("type")
         if dtype == "metadata":
@@ -2999,6 +3035,31 @@ def _block_el(node, heading_level=3):
     return content if content.strip() else None
 
 
+def _ends_with_list(chunk):
+    """True if the last flush-left paragraph of chunk is a list item (an
+    indented paragraph after it is still part of that item)."""
+    for seg in reversed(chunk.split("\n\n")):
+        if seg and not seg[0].isspace():
+            return seg.startswith(("- ", "+ "))
+    return False
+
+
+def _join_blocks(parts):
+    """Join rendered block chunks with blank lines. A chunk that opens with a
+    comment (a round-trip marker, "/*rtN*/") right after a list is prefixed
+    with an empty "#[]": Typst skips a leading comment when deciding where a
+    list item ends, so without it the following paragraph is parsed as a
+    continuation of the last item and rendered indented under it."""
+    out = []
+    for p in parts:
+        if not (p and p.strip()):
+            continue
+        if out and p.startswith("/*") and _ends_with_list(out[-1]):
+            p = "#[]" + p
+        out.append(p)
+    return "\n\n".join(out)
+
+
 def _blocks(node, heading_level=3):
     """Render the block-level children of a TEI element to Typst."""
     parts = []
@@ -3010,7 +3071,7 @@ def _blocks(node, heading_level=3):
             parts.append(chunk)
         if child.tail and child.tail.strip():
             parts.append(_tescape(child.tail.strip()))
-    return "\n\n".join(p for p in parts if p and p.strip())
+    return _join_blocks(parts)
 
 
 def _typst_listbibl(listbibl_node):
@@ -3105,7 +3166,7 @@ def _typst_section(section_node):
                     sub_body_parts.append(chunk)
                 if grandchild.tail and grandchild.tail.strip():
                     sub_body_parts.append(_tescape(grandchild.tail.strip()))
-            sub_body = "\n\n".join(p for p in sub_body_parts if p and p.strip())
+            sub_body = _join_blocks(sub_body_parts)
             if sub_body.strip():
                 sub_parts.append(sub_body)
             parts.append("\n\n".join(p for p in sub_parts if p.strip()))
@@ -3118,7 +3179,7 @@ def _typst_section(section_node):
         if child.tail and child.tail.strip():
             parts.append(_tescape(child.tail.strip()))
 
-    return "\n\n".join(p for p in parts if p and p.strip())
+    return _join_blocks(parts)
 
 
 def _typst_objection(objection_node, heading_level=3):
@@ -3514,26 +3575,24 @@ def generate_typst_doc(xml_path):
         '\n'
         '#show heading.where(level: 1): it => [\n'
         '  #v(1.6em, weak: true)\n'
-        '  #text(size: 16pt, weight: "bold", fill: accent)[#it]\n'
-        '  #v(0.2em, weak: true)\n'
-        '  #line(length: 100%, stroke: 0.5pt + q-border)\n'
+        '  #text(size: 14pt, weight: "bold", fill: accent)[#it]\n'
         '  #v(0.9em, weak: true)\n'
         ']\n'
         '#show heading.where(level: 2): it => [\n'
         '  #v(1.4em, weak: true)\n'
-        '  #text(size: 14pt, weight: "bold", fill: accent)[#it]\n'
+        '  #text(size: 12pt, weight: "bold", style: "italic", fill: accent)[#it.body]\n'
         '  #v(1.3em, weak: true)\n'
         ']\n'
         '#show heading.where(level: 3): it => [\n'
         '  #v(1.4em, weak: true)\n'
-        '  #text(size: 12pt, weight: "regular", fill: accent)[#it]\n'
+        '  #text(size: 12pt, weight: "regular", style: "normal", fill: accent)[#it.body]\n'
         '  #v(1em, weak: true)\n'
         ']\n'
         '#show heading.where(level: 4): it => [\n'
         '  #v(1.6em, weak: true)\n'
         '  #line(length: 35%, stroke: 0.6pt + q-border)\n'
         '  #v(0.5em, weak: true)\n'
-        '  #text(size: 11pt, weight: "bold", fill: accent)[#it]\n'
+        '  #text(size: 12pt, weight: "regular", style: "normal", fill: accent)[#it.body]\n'
         '  #v(0.7em, weak: true)\n'
         ']\n'
         '\n'

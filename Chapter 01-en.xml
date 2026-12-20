@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
   <teiHeader>
     <fileDesc>
@@ -15,7 +14,7 @@
         <biblStruct>
           <monogr>
             <title level="m">Superhuman — Chapter I: The Superhuman and the Übermensch</title>
-            <author ref="#REIMEN_Nicolas">Nicolas Reimen</author>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
           </monogr>
         </biblStruct>
       </sourceDesc>
@@ -49,6 +48,7 @@
           <p>Far from the demented <q>honesty</q> of Friedrich Nietzsche (<q>Why I Write Such Good Books,</q> <q>I, Dionysus,</q> etc.) and his final stop at the asylum, the practical Nietzschean, the concrete Nietzschean of our time, must advance masked. Thus everyone lays claim to cosmic kingship while posing as a paragon of humility. And so we see nothing but humble people everywhere, while the demon of the <term xml:lang="de" rend="italic">Übermensch</term> possesses us all.</p>
 
           <cit>
+            <quote xml:lang="fr">Chacun se croit seul en enfer et c’est cela l’enfer.</quote>
             <quote>Each one believes himself alone in hell, and that is what hell is.</quote>
             <bibl><author xml:id="GIRARD-René">René Girard</author>, <title level="m" rend="italic">Mensonge romantique et vérité romanesque</title> (1961), <pubPlace>Paris</pubPlace>, <publisher>Hachette Littératures</publisher>, coll. <q>Pluriel,</q> <date when="2003">2003</date>, <citedRange unit="page">p. 74</citedRange> (our translation).</bibl>
           </cit>
@@ -64,6 +64,21 @@
           <p>The rest of this book is the account of a discovery. Crushed though we are under the burden of the demented <term xml:lang="de" rend="italic">Übermensch</term>, it is possible to rediscover that the superhuman outside ourselves is not, in fact, dead. Contemplating the path traveled by religious phenomena over the last six millennia allows us to perceive that it is religion itself that is super-human. For many of us, what has died is the traditional vocabulary of religion — not religion itself, nor what one is tempted to call its object, that is to say its Subject, which we shall have to discover. Words such as <q>Lord,</q> <q>Heaven,</q> <q>Redemption</q> or <q>sin</q> make us uneasy, for we no longer have any idea what they meant when they were alive. The semantic drift they have undergone is devastating. With <q>Christ</q> or <q>Love,</q> it is worse still. Yes, even — and above all — <q>Love.</q></p>
 
           <p>Paradoxically, it is history, in principle <q>atheist,</q> that leads us to this discovery. If we are willing to overcome the scattering of academic specializations and sources, an image of unity and progressive emergence appears before our eyes, comparable to the <term xml:lang="la" rend="italic">Totus Christus</term> of Saint Augustine, or to the tower under construction in the <title>Shepherd</title> of Hermas. The paradox is only apparent: the modern historical approach is the daughter of Christianity. It has always been the search for, and the contemplation of, the traces left by the superhuman in time.</p>
+        </div>
+
+        <div type="subsection" n="1.3" xml:id="en_ch1_3">
+          <head>I.3 Tukamo and Kusapo</head>
+
+          <p>We must now look more closely at the problem of vocabulary raised above. We can no longer use the word <q>God</q>: it is, as we have said, a word from another age. To use it today would make us either an improbable ignoramus, centuries behind the times, or, more likely, a traditionalist who is at least partly a hypocrite. We shall also avoid <q>the deity,</q> <q>the divine</q> or <q>the transcendent,</q> which smack all too much of the <q>Temple of Reason</q> or the <q>Supreme Being</q> — all those attempts we have made over the last three centuries to speak of the superhuman without truly respecting it. To cut the Gordian knot, we have coined two theonyms, chosen at random, with no requirement other than simplicity and ease of pronunciation in our two languages of expression, French and English:</p>
+
+          <list>
+            <item><hi rend="italic">Tukamo</hi>: the <q>All</q> of our incipit;</item>
+            <item><hi rend="italic">Kusapo</hi>: the being whose footprints in the world make up the <q>religious fact.</q></item>
+          </list>
+
+          <p>In Christian terms, Tukamo may be interpreted as <q>the Father</q> and Kusapo as <q>the Son.</q> We shall see later that most specialists agree on the binitarian character of the earliest Christian theology; in that context, Kusapo is as much spirit as incarnation. In Hindu terms, one may see Tukamo as <hi rend="italic">Viṣṇu</hi> and Kusapo as <hi rend="italic">Kṛṣṇa</hi>. In Islam, Tukamo would be Allah, and Kusapo the <term xml:lang="ar-Latn" rend="italic">al-Ḥaqīqa al-Muḥammadiyya</term> (the <q>Muhammadan Reality</q>), the spirit of the Prophet. Finally, in Buddhist terms — in the Pure Land version — Tukamo would be <hi rend="italic">Amitābha</hi> and Kusapo <hi rend="italic">Śākyamuni</hi>. Are we thus arriving at the age-old <q>all religions are equally valid</q>? Of course not. The attentive and informed reader will have noticed that our inventory includes neither <hi rend="italic">all</hi> of Buddhism nor <hi rend="italic">all</hi> of Hinduism, and that the Muslim formula we have adopted is not universally accepted. Nor does our Christian parallel embrace Christianity as a whole. We are bound to say that in religion there is also the Devil — that is, what one rejects. The religious fact includes many harmful phenomena, as we saw at Little Saint James and in Sicily; we shall call them, as above, <q>demons.</q></p>
+
+          <p>Is all this consistent? What ontology do we imagine behind our two theonyms? We decline to answer either question. As Ludwig Wittgenstein clearly showed, language does not need the <q>crystalline purity</q> of logic to be effective and meaningful. We must agree to stay within the <q>limits of language,</q> on pain of bumping our heads against them.<note place="foot">We are paraphrasing § 119 of Ludwig Wittgenstein’s <bibl><title level="m" rend="italic">Philosophical Investigations</title> (<title level="m" rend="italic" xml:lang="de">Philosophische Untersuchungen</title>, trans. G. E. M. Anscombe, <pubPlace>Oxford</pubPlace>, <publisher>Blackwell</publisher>, <date when="1953">1953</date>, posthumous)</bibl>: <q>The results of philosophy are the uncovering of one or another piece of plain nonsense and of bumps that the understanding has got by running its head up against the limits of language. These bumps make us see the value of the discovery.</q> The <q>crystalline purity</q> of logic comes from § 107 of the same work.</note> We shall see further on how, in our view, the threefold division Tukamo / Kusapo / demons may be conceived: that is the very subject of this book.</p>
         </div>
       </div>
     </body>

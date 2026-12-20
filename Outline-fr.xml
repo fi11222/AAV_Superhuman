@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title type="main" xml:id="Surhumain_FR_01">SURHUMAIN</title>
         <title type="sub">Contre le Surhomme : thermodynamique du sacré, fondateurs fictifs et idolâtrie moderne du prochain</title>
-        <author xml:id="REIMEN_Nicolas">Nicolas Reimen</author>
+        <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
       </titleStmt>
       <publicationStmt>
         <date>2026-12-19</date>

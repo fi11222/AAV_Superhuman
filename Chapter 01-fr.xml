@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
   <teiHeader>
     <fileDesc>
@@ -15,7 +14,7 @@
         <biblStruct>
           <monogr>
             <title level="m">Surhumain — Chapitre I : Le Surhumain et le Surhomme</title>
-            <author ref="#REIMEN_Nicolas">Nicolas Reimen</author>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
           </monogr>
         </biblStruct>
       </sourceDesc>
@@ -64,6 +63,20 @@
           <p>Le reste de cet ouvrage est le récit d’une découverte. Tout écrasés que nous soyons sous le fardeau du Surhomme dément, il nous est possible de redécouvrir que le surhumain hors de nous n’est, en fait, pas mort. La contemplation du chemin parcouru par les phénomènes religieux au cours des six derniers millénaires nous permet d’apercevoir que c’est la religion elle-même qui est sur-humaine. Pour beaucoup d’entre nous, c’est le vocabulaire traditionnel de la religion qui est mort — non la religion elle-même, ni ce que l’on serait tenté d’appeler son objet, c’est-à-dire son Sujet, qu’il nous faudra découvrir. Des mots comme <q>Seigneur</q>, <q>Ciel</q>, <q>Rédemption</q> ou <q>péché</q> suscitent en nous de la gêne, car nous ne comprenons plus du tout ce qu’ils voulaient dire lorsqu’ils étaient vivants. Le glissement sémantique qu’ils ont subi est dévastateur. Pour <q>Christ</q> ou <q>Amour</q>, c’est pire encore. Oui, même — et surtout — <q>Amour</q>.</p>
 
           <p>Paradoxalement, c’est l’histoire, en principe <q>athée</q>, qui nous conduit à cette découverte. Si nous acceptons de surmonter l’éparpillement des spécialités universitaires et des sources, une image d’unité et d’émergence progressive apparaît sous nos yeux, comparable au <term xml:lang="la" rend="italic">Totus Christus</term> de saint Augustin ou à la tour en construction du <title>Pasteur</title> d’Hermas. Le paradoxe n’est qu’apparent : l’approche historique moderne est fille du christianisme. Elle a toujours été la recherche et la contemplation des traces laissées par le surhumain dans le temps.</p>
+        </div>
+        <div type="subsection" n="1.3" xml:id="fr_ch1_3">
+          <head>I.3 Tukamo et Kusapo</head>
+
+          <p>Il nous faut ici examiner de plus près la difficulté de vocabulaire évoquée plus haut. Nous ne pouvons plus employer le mot <q>Dieu</q> : c’est, nous l’avons dit, un mot d’autrefois. L’employer aujourd’hui ferait de nous soit un ignorant improbable, en retard de plusieurs siècles, soit, plus vraisemblablement, un traditionaliste au moins en partie hypocrite. Nous éviterons aussi <q>la divinité</q>, <q>le divin</q> ou <q>le transcendant</q>, qui sentent par trop le <q>temple de la Raison</q> ou l’<q>Être suprême</q> — toutes ces tentatives que nous avons faites depuis trois siècles pour parler du surhumain sans vraiment le respecter. Pour trancher le nœud gordien, nous avons forgé deux théonymes, choisis au hasard, avec pour seul impératif la simplicité et l’aisance de prononciation dans nos deux langues d’expression, le français et l’anglais :</p>
+
+          <list>
+            <item><hi rend="italic">Tukamo</hi> : le <q>Tout</q> de notre incipit ;</item>
+            <item><hi rend="italic">Kusapo</hi> : l’être dont le <q>fait religieux</q> constitue les empreintes de pas dans le monde.</item>
+          </list>
+
+          <p>En termes chrétiens, on peut interpréter Tukamo comme <q>le Père</q> et Kusapo comme <q>le Fils</q>. Nous verrons par la suite que les spécialistes s’accordent, dans leur majorité, sur le caractère binitaire de la théologie chrétienne la plus ancienne ; dans ce contexte, Kusapo est autant esprit qu’incarnation. En termes hindous, on peut voir en Tukamo <hi rend="italic">Viṣṇu</hi> et en Kusapo <hi rend="italic">Kṛṣṇa</hi>. En islam, Tukamo serait Allah, et Kusapo la <term xml:lang="ar-Latn" rend="italic">al-Ḥaqīqa al-Muḥammadiyya</term> (la <q>Réalité muhammadienne</q>), l’esprit du Prophète. Enfin, en termes bouddhiques — dans la version de la Terre pure —, Tukamo serait <hi rend="italic">Amitābha</hi> et Kusapo <hi rend="italic">Śākyamuni</hi>. Aboutissons-nous ainsi à l’éternel <q>toutes les religions se valent</q> ? Évidemment pas. Le lecteur attentif et informé aura remarqué que nous n’avons inclus dans notre inventaire ni <hi rend="italic">tout</hi> le bouddhisme ni <hi rend="italic">tout</hi> l’hindouisme, et que la formule musulmane retenue ne fait pas l’unanimité. Notre parallèle chrétien n’embrasse pas davantage le christianisme tout entier. Force nous est de dire que, dans la religion, il y a aussi le Diable, c’est-à-dire ce que l’on rejette. Le fait religieux comporte bien des phénomènes néfastes, comme nous l’avons vu à Little Saint James et en Sicile ; nous les appellerons, comme plus haut, des <q>démons</q>.</p>
+
+          <p> Tout cela est-il cohérent ? Quelle ontologie imaginons-nous derrière nos deux théonymes ? Nous refusons de répondre à ces deux questions. Comme l’a bien montré Ludwig Wittgenstein, le langage n’a pas besoin de la <q>pureté cristalline</q> de la logique pour être efficace et signifiant. Il nous faut accepter de rester dans les <q>limites du langage</q>, sous peine de nous y cogner la tête<note place="foot">Nous paraphrasons le § 119 des <bibl><title level="m" rend="italic">Recherches philosophiques</title> (<title level="m" rend="italic" xml:lang="de">Philosophische Untersuchungen</title>, <pubPlace>Oxford</pubPlace>, <publisher>Blackwell</publisher>, <date when="1953">1953</date>, posthume)</bibl> de Ludwig Wittgenstein : <q>Les résultats de la philosophie sont la découverte de quelque simple non-sens et les bosses que l’entendement s’est faites en se heurtant aux limites du langage. Ce sont ces bosses qui nous font reconnaître la valeur de cette découverte</q> (notre traduction). La <q>pureté cristalline</q> de la logique vient du § 107 du même ouvrage.</note>. Nous verrons dans la suite comment, selon nous, peut se concevoir la tripartition Tukamo / Kusapo / démons : c’est l’objet même de cet ouvrage.</p>
         </div>
       </div>
     </body>
