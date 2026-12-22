@@ -147,3 +147,310 @@ Ce chapitre déploie la téléologie macro-historique et paléontologique de #em
 == Chapitre 26 — Exorciser le Surhomme : vocations dans Kusapo, hygiène du crédit et construction de l’arche
 
 Traduisant la théologie de #emph[Tukamo] et #emph[Kusapo] en discipline existentielle et institutionnelle au cœur de l'infestation terminale du troisième stade, ce chapitre final récuse aussi bien la technognose transhumaniste que deux siècles de « conservatisme » burkéen — lequel s'est enfermé dans #emph[le piège de Caton], défendant en somnambule tout le fatras des coutumes héritées (y compris des moteurs déguisés de l'#emph[E-Anna] tels que Versailles, l'immunité des pensionnats élitistes et des fraternités, ou l'absolutisme marchand du divertissement algorithmique) faute d'avoir su isoler les deux seules défenses vitales de l'Occident : la quarantaine externe du Champ de crédit et la #emph[porneiomachia] intérieure. Au sein du méga-processus monergiste de #emph[Kusapo], le croyant sauvé accomplit l'une de deux vocations complémentaires : soit celle de #emph[l'entrepreneur sacrificiel « aux confins de Kusapo »] — modelé non sur les titans randiens de l'ego (Musk, Bezos), mais sur les fourmis humbles et anonymes de la frontière incarnées par la famille Ingalls chez Laura Ingalls Wilder —, affrontant le chaos conditionnel (P ∈ \]0, 1\[) par l'essai et l'erreur où la faillite (« Cela n'a pas fonctionné ») constitue une télémétrie précieuse dépourvue de toute souillure morale (dissociant l'échec technique de l'#emph[hamartia], réservée à la seule #emph[conversio ad creaturam]) ; soit celle du #emph[rouage bureaucratique conscient « au cœur de Kusapo »], assurant le métabolisme interne du corps dans la certitude mathématique de sa résurrection, tous deux soudés par une #emph[agapē] dépouillée de toute sentimentalité orgueilleuse (l'instinct de cohésion du troupeau de mammifères sociaux transfiguré par la grâce). Prenant acte de la capture de la censure d'État par l'orthodoxie adverse, l'ouvrage appelle à une #emph[construction d'arche] décentralisée : désertion des triangles du faux #emph[prasād] publicitaire et du prestige numérique, instauration d'une contre-catéchèse de la #emph[Confiance et du Témoignage] (audit en amont des témoins primaires et responsabilité fiduciaire nominative sur le modèle des souscripteurs de la Lloyd's), et reddition émancipatrice de la #emph[Légion] néotestamentaire et dostoïevskienne (Mc 5, 1-20) d'atomes autolâtres rétrécis devant l'unique Individu véritable du cosmos — le #emph[monogenēs Kusapo].
+
+= Annexe: Table de correspondance des termes
+
+#set text(size: 8.8pt)
+#set par(justify: false, leading: 0.58em)
+
+#table(
+  columns: (21%, 39.5%, 39.5%),
+  align: left,
+  inset: (x: 7pt, y: 5.5pt),
+  stroke: (paint: rgb("#bfd7f0"), thickness: 0.5pt),
+
+  table.header(
+    table.cell(fill: accent)[#text(fill: white, weight: "bold")[Concept / Slot structurel]],
+    table.cell(fill: accent)[#text(fill: white, weight: "bold")[Français primaire (Théorie clinique glaciale)]],
+    table.cell(fill: accent)[#text(fill: white, weight: "bold")[Anglais secondaire (Pugilistique & philologique)]],
+  ),
+
+  // SECTION I
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[I. Polarité ontologique, théonymes et posture méthodologique (Parties I & VII)]],
+
+  [#strong[Central Ontological Polarity]],
+  [#emph[Le Surhumain] contre #emph[le Surhomme]],
+  [#emph[The Superhuman] vs. the #emph[Übermensch]],
+
+  [#strong[Binitarian Theonyms & Antagonists]],
+  [#emph[Tukamo] (le Tout vertical inaccessible), #emph[Kusapo] (l'opérateur binitaire du fait religieux), #emph[les démons]],
+  [#emph[Tukamo] (the vertical All / Father), #emph[Kusapo] (binitarian Spirit-Son footprints in history), #emph[demons]],
+
+  [#strong[Constructive Theological Method]],
+  [#emph[La re-mythologisation] (réinitialisation cognitive dans les limites wittgensteiniennes du langage)],
+  [#emph[Re-mythologization] (baggage-free cognitive reset vs. Bultmannian demythologization)],
+
+  [#strong[Mimetic Psychopathology]],
+  [#emph[La possession démoniaque] (cycles d'élan maniaque vers le médiateur et d'effondrement balistique, Oughourlian)],
+  [#emph[Demonic possession] (ballistic Icarus surge toward the idol and depressive crash)],
+
+  [#strong[Ego Circuit-Breaker Against Inference]],
+  [#emph[Le veto d'anticipation] (la raison instrumentalisée comme avocat de la défense de l'Ego)],
+  [The "look-ahead veto" (reason on retainer as defense counsel for the Sovereign Self)],
+
+  [#strong[Academic Guild Paralysis]],
+  [#emph[L'empire académique des nietzschéens honteux] (pacte de médiocrité contre l'humiliation statutaire)],
+  ["Closeted Nietzschean" guild mediocrity (zero-sum tenure herd crushing new ideas)],
+
+  [#strong[Authorial Stance Before Rupture]],
+  [#emph[La construction de l'arche conceptuelle] avant l'effondrement],
+  [Pre-collapse conceptual "ark-building"],
+
+  // SECTION II
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[II. Thermodynamique du sacré et modèle de la double souveraineté (Partie II)]],
+
+  [#strong[Dual Urban Precincts]],
+  [#emph[L'enceinte verticale du Kullaba] (Anu / #emph[ensi]) face au #emph[complexe horizontal de l'E-Anna] (Inanna-Ishtar / #emph[lugal])],
+  [Vertical #emph[Kullaba] precinct (scribe-priests) vs. horizontal #emph[E-Anna] engine (warlord + martial-erotic goddess)],
+
+  [#strong[E-Anna Warlord Archetype]],
+  [#emph[Le chef de meute martial-érotique] (prototype : #emph[lugal])],
+  [BDMB ("Big Dick Macho Boss")],
+
+  [#strong[Second-Function Brotherhood]],
+  [#emph[La meute martiale-orgiaste] (\*#emph[kóryos] / #emph[vrātya])],
+  [The "fighting and fucking" \*#emph[kóryos] warband],
+
+  [#strong[Mesopotamian Erotic Sovereignty]],
+  [#emph[Le kuzbu royal] (charme viril) et #emph[le surcodage despotique] (#emph[Urstaat], Deleuze & Guattari)],
+  [Royal #emph[kuzbu] ("virile allure") & despotic #emph[Urstaat] overcoding],
+
+  [#strong[Dual Sovereignty Synthesis]],
+  [#emph[Le poing ishtarien dans le gant juridique du Kullaba]],
+  ["An Ishtarian fist in a Kullaba glove"],
+
+  [#strong[Kullaba Counter-Mobilization]],
+  [#emph[La coalition des doux] (régulateur thermodynamique et arbitrage linguistique)],
+  ["Coalition of the meek" (#emph[Kullaba] thermodynamic fire extinguisher)],
+
+  [#strong[Overt vs. Covert Regimes]],
+  [#emph[« Le Rouge »] (idolâtrie charismatique d'État, médiation externe) et #emph[« le Noir »] (captation souterraine, médiation interne)],
+  ["The Red" (overt state charisma / external mediation) & "The Black" (covert sequestration / internal mediation)],
+
+  [#strong[Rogue Charismatic Breakout]],
+  [#emph[Le sargonisme] (usurpation martiale-érotique à nu contournant le #emph[Kullaba])],
+  [#emph[Sargonitis] (raw BDMB breakout defiantly bypassing the #emph[Kullaba])],
+
+  [#strong[Medieval E-Anna Loophole]],
+  [#emph[La religion souterraine] & #emph[l'excuse juridique du divertissement profane]],
+  ["Stealth religion" & the "secular entertainment" alibi],
+
+  [#strong[Elitist Gnostic-Erotic Fusion]],
+  [#emph[La synthèse Sophia + Inanna] (alliance du lupanar sacré et de la gnose élitiste, de Palerme à Little Saint James)],
+  [The #emph[Sofia + Inanna] synthesis (fusing elitist #emph[gnōsis] bait with a walled-off #emph[sacer] harem)],
+
+  [#strong[Internalized Anti-E-Anna Warfare]],
+  [#emph[La porneiomachia] (le #emph[Kullaba] intériorisé et le « guet » de la conscience, d'Augustin à Calvin)],
+  [#emph[Porneiomachia] (internalized mortal war on #emph[porneia] and the BDMB)],
+
+  // SECTION III
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[III. Pisticisme paléo-chrétien et comptabilité fiduciaire du salut (Partie III)]],
+
+  [#strong[Pre-Alexandrian Pistic Core]],
+  [#emph[Le pisticisme sceptique (« Sextus Empiricus avec la Croix »)]],
+  [Skeptical Pisticism ("Sextus Empiricus + the Cross")],
+
+  [#strong[Pauline Grammatical Reversals]],
+  [#emph[Les inversions passives pauliniennes] (« saisi par le Christ », « connu par Dieu » : le poing stoïcien de Zénon desserré)],
+  [Pauline passive inversions ("grasped by Christ," "known by God" — prying open Zeno's clenched fist)],
+
+  [#strong[Forensic & Covenantal Truth]],
+  [#emph[L'alētheia fiduciaire] (franchise sans dissimulation unie à la fiabilité #emph[ʾĕmet], étrangère à l'ontologie platonicienne)],
+  ["No-cover-up" forensic #emph[alētheia] & covenantal #emph[ʾĕmet] (zero intersection with Platonic Being)],
+
+  [#strong[Bookkeeping Liability & Cross-Out]],
+  [#emph[Les arriérés du grand livre (opheilēmata)] et #emph[la radiation en Chi du cheirographon]],
+  [Defaulted ledger arrears (#emph[opheilēmata]) & the X-cancelled IOU (#emph[cheirographon]) nailed to the Wood],
+
+  [#strong[Religious Portfolio Bet-Hedger]],
+  [#emph[Le dipsychos] (l'âme divisée / le spéculateur religieux à double mise)],
+  [The #emph[dipsychos] ("two-souled" religious bet-hedger)],
+
+  [#strong[Gospel Anti-Epistemic Discipline]],
+  [#emph[L'ascèse lexicale marcienne] et #emph[le protocole testimonial johannique (martyria)]],
+  [Mark's lexical starvation diet & John's courtroom witness protocol],
+
+  [#strong[Irenaean Demolition & Exhibition]],
+  [#emph[Le renversement néo-pyrrhonien (anatropē)] et #emph[l'exposition publique non syllogistique (epideixis contre apodeixis)]],
+  [Irenaeus's Pyrrhonian sledgehammer (#emph[anatropē]) & public exhibition (#emph[epideixis] vs. deductive #emph[apodeixis])],
+
+  // SECTION IV
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[IV. Loi d'évolution des fondateurs inexistants (Partie IV)]],
+
+  [#strong[Founder Evolution Law]],
+  [#emph[Le fondateur-écran (toile vierge rétrojetée)] face à #emph[la friction biographique]],
+  [Blank-canvas "cat out of the hat" vs. biographical friction],
+
+  [#strong[Stalemate & Systemic Purge]],
+  [#emph[L'isosthénie dans les tranchées (Verdun dogmatique)] & #emph[l'élagage cathartique]],
+  ["Verdun-style debates" & Schumpeterian "cathartic slimming down"],
+
+  [#strong[Asymmetric Narrative Lock-In]],
+  [#emph[Le verrouillage narratif asymétrique] (la réappropriation hostile co-signant l'historicité du fondateur fictif)],
+  [Asymmetric narrative lock-in (hostile #emph[Matthew] / Jain counter-rewrite co-signing the fictional founder)],
+
+  [#strong[Pre-Sectarian Ur-Buddhism]],
+  [#emph[« Pyrrhon avec la flèche empoisonnée »] (le #emph[śramaṇisme] gandhārien pré-sectaire)],
+  ["Pyrrho + the Poisoned Arrow" (pre-sectarian Taxilan/Gandhāran #emph[Śramaṇism])],
+
+  [#strong[Near Eastern Macro-Tectonics]],
+  [#emph[La ré-sémitisation du Proche-Orient] (contre-offensive unitaire face aux « Deux Puissances au Ciel » hellénisées)],
+  [1,200-year re-Semiticization of the Middle East (unitarian #emph[Sharīʿa] vs. Hellenized "Two Powers")],
+
+  // SECTION V
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[V. Biologie évolutive, physique du champ de crédit et pathologies épistémiques (Partie V)]],
+
+  [#strong[Evolutionary Biology of Trust]],
+  [#emph[La biologie évolutive de la confiance : axe viscéral (attraction/dégoût) et axe statutaire (haut/bas)]],
+  [Evolutionary wetware of trust: #emph[yum/yuck] + #emph[above/below]],
+
+  [#strong[Dual Biological Authorities]],
+  [#emph[L'autorité sexuelle (AS / dominance agonistique)] face à #emph[l'autorité linguistique (AL / prestige syntaxique)]],
+  [Sexual Authority (SA / primate alpha dominance) vs. Linguistic Authority (LA / rule-following prestige)],
+
+  [#strong[Dual Facets of Pride]],
+  [#emph[L'orgueil hubristique] (circuit de dominance) face à #emph[la fierté authentique] (circuit de prestige)],
+  [Hubristic Pride (Dominance track) vs. Authentic Pride (Prestige track)],
+
+  [#strong[Trust-Field Variables]],
+  [#emph[Probabilité] (P ∈ \]0, 1\[), #emph[Degré de crédence] (DdC ∈ \[0, 1\]), #emph[Champ de crédit] (C ∈ ℝ), #emph[Force de désirabilité] (FD ∈ ℝ), #emph[Crédit figé]],
+  [Probability (P ∈ \]0, 1\[), Degree of Belief (DoB ∈ \[0, 1\]), Credit Field (C ∈ ℝ), Desirability Index (DI ∈ ℝ), Frozen Credit],
+
+  [#strong[Girardian Definition of Idolatry]],
+  [#emph[La pollution du champ de crédit] (captation mimétique de la #emph[FD] par inflation non gagée du médiateur)],
+  [#emph[Credit-Field Pollution] (Girardian neighbor-idolatry hijacking DI)],
+
+  [#strong[Pistic Conviction vs. Brittle Safety]],
+  [#emph[La certitudo fiduciaire lucide] face à #emph[l'illusion de securitas]],
+  [Unhedged pistic #emph[certitudo] vs. brittle compliance #emph[securitas] ("delta-neutral" bourgeois religion)],
+
+  [#strong[Kuhnian Messianic Conversion]],
+  [#emph[Le basculement kuhnien de Barabbas au Crucifié] et #emph[le transfert ethnique de la paroikia]],
+  [The Barabbas-to-Crucified Kuhnian paradigm shift (& #emph[paroikia] ethnic transfer)],
+
+  [#strong[Pathology of Greek Philosophy]],
+  [#emph[L'onanisme de la compétence] (patient zéro : Alcibiade, intoxiqué au venin des #emph[psilois logois])],
+  [Drug-like "competence onanism" (Patient Zero: Alcibiades hooked on Socratic "bare words")],
+
+  [#strong[Four Occupational Pathologies]],
+  [#emph[La silicose professionnelle de l'enseignant (la chaire), du poseur de salon, du magistrat et de l'amuseur]],
+  [Occupational silicosis of the teacher (#emph[Katheder]), the salon poseur, the magistrate, and the megachurch entertainer],
+
+  [#strong[Epistemic Hedge in Theology]],
+  [#emph[Le pélagianisme épistémique] (sauvetage clandestin d'une faculté cognitive autonome soustraite à la Croix)],
+  [Epistemic Pelagianism (smuggling an uncrucified knowing faculty back into grace)],
+
+  [#strong[Clerical Genesis of Rationalism]],
+  [#emph[La trahison interne des fils de presbytère (Pfarrhaus)] et #emph[la liquidation académique en quatre villes]],
+  [The #emph[Pfarrhaus] inside job (pastors' sons unscrewing the Reformation lid) & four-city academic liquidation],
+
+  [#strong[Kantian Epistemology & Ethics]],
+  [#emph[Le scepticisme travesti en rationalisme législateur] (« fausses fenêtres ») et #emph[l'inversion frauduleuse de la créance morale (Autonomie)]],
+  [Disguised skepticism in Prussian rationalist uniform ("blind windows") & bourgeois moral embezzlement (#emph[Autonomie])],
+
+  [#strong[Late-Modern Academic Posture]],
+  [#emph[L'immunité pyrrhonienne sans la modestie pyrrhonienne]],
+  [Pyrrhonian immunity without Pyrrhonian modesty (stamping Augustus's face on base copper coin)],
+
+  [#strong[IB Pedagogical Illusion]],
+  [#emph[L'imposture sémantique de « l'apprenant-sachant »] et #emph[le skandalon pédagogique (anomie durkheimienne)]],
+  [The fake "Knower" badge in IB TOK & pedagogical #emph[skandalon] (preloaded expectation time-bombs)],
+
+  [#strong[Institutional Herd Silence]],
+  [#emph[La falsification des préférences] (le chantage statutaire des #emph[Habits neufs de l'empereur])],
+  [Preference falsification (Kuran's #emph[Emperor's New Clothes] status blackmail)],
+
+  [#strong[University Certification Liability]],
+  [#emph[La censura magistérielle] et #emph[la responsabilité fiduciaire nominative de la chaire (licentia docendi)]],
+  [Magisterial skin-in-the-game (#emph[censura] & Lloyd's-style signed certification vs. #emph[Lehrfreiheit] impunity)],
+
+  [#strong[Bureaucratic Risk-Shifting]],
+  [#emph[Les puits d'irresponsabilité] et #emph[le fétichisme réglementaire (le Corban moderne)]],
+  ["Accountability sinks" & trillion-dollar regulatory #emph[Corban] arbitrage],
+
+  [#strong[Courtroom Step-Function]],
+  [#emph[Le saut binaire de l'intime conviction] (DdC < 1 ↦ 0)],
+  [Jury deliberation binary step-function (DoB < 1 ↦ 0, barring "Trial by Mathematics")],
+
+  // SECTION VI
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[VI. Infestation démoniaque moderne et liturgie de l'effondrement (Partie VI)]],
+
+  [#strong[The 1850 Bourgeois Panic]],
+  [#emph[Le boomerang marxiste de 1850] (le Dieu crucifié réembauché tardivement comme gendarme de la propriété)],
+  [The 1785-to-1850 Marx boomerang (panicked Voltaireans rehiring parish priests as property cops)],
+
+  [#strong[Two-Layer Western Immune System]],
+  [#emph[La double prophylaxie occidentale : répression externe du délit de prédication et police interne du délit de pensée]],
+  [Two-layer Western immune system: medieval "preach-crime" + Calvinist "thought-crime" policing],
+
+  [#strong[Modern Gendered Self-Idolatry]],
+  [#emph[L'autolâtrie nietzschéenne (à polarité masculine ou féminine)]],
+  [MCNSW & FCNSW (Male/Female-Centric Nietzschean Self-Worship)],
+
+  [#strong[DEI Altruistic Camouflage]],
+  [#emph[Le bouclier victimaire de l'autolâtrie] (la victime consacrée érigée en bélier contre toute norme objective)],
+  [The consecrated-victim human shield (altruistic incognito for retail self-worship)],
+
+  [#strong[Advertising Consumer Liturgy]],
+  [#emph[L'économie publicitaire du faux prasād (kūṭa-prasāda : communion marchande à l'idole)]],
+  [Madison Avenue's #emph[prasād] economy (#emph[kūṭa-prasāda] / branding as eucharistic idol-consumption)],
+
+  [#strong[Digital / AI Dualism]],
+  [#emph[La technognose transhumaniste] (l'acosmisme gnostique sans Dieu)],
+  [Silicon Valley #emph[TechGnosis] (mind-uploading contempt for biological "meat")],
+
+  [#strong[Collegiate Ritual Sanctuary]],
+  [#emph[Le tantrisme du cloaque]],
+  [#emph[McThelema] / running a frat-house "train"],
+
+  [#strong[Campus Liturgical Roles]],
+  [#emph[L'alpha officiant] & #emph[la chair sacrificielle (la coquette excommuniée par les tribunaux internes de ses paires)]],
+  [Frat "Chad / Legend" & sorority "Stacy / frat mattress" (purged by Standards Boards & GreekRank)],
+
+  [#strong[Terminal Girardian Master]],
+  [#emph[La tératolâtrie masochiste] (#emph[le bourreau délicieux])],
+  ["Badass" monster-worship / the #emph[bourreau délicieux]],
+
+  [#strong[Modern Stealth-Religion Alibi]],
+  [#emph[L'alibi clinique de la « santé mentale »] et #emph[la pathologie iatrogène du moi autonome (l'enfer adolescent)]],
+  [The "clinical health" Trojan horse (First-Table #emph[psychoheresy]) & iatrogenic "Adolescence Hell"],
+
+  [#strong[Adolescent Screen Cynicism]],
+  [#emph[La crédulité mimétique] (l'ironie d'emprunt privée de toute friction matérielle)],
+  [Sitcom-borrowed "mimetic gullibility" (zero material-friction unreality)],
+
+  [#strong[Teen NVE Digital Rung]],
+  [#emph[L'extrémisme violent nihiliste (EVN) : l'apocalypse mimétique souterraine] (#emph[LoreBooks], scarifications dédiées, piégeage par complicité)],
+  [Clout-chasing gore/suicide packs (764 / The Com: "LoreBooks," carved "cut signs," swatting, & complicity entrapment)],
+
+  // SECTION VII
+  table.cell(colspan: 3, fill: q-bg)[#text(fill: accent, weight: "bold")[VII. Théologie constructive de Tukamo et Kusapo (Partie VII)]],
+
+  [#strong[Linguistic Root of Sin]],
+  [#emph[La malédiction du langage] (l'insolvabilité structurelle de la promesse humaine dans l'incertitude)],
+  ["The curse of language" (promissory default under finite uncertainty)],
+
+  [#strong[Eschatological Counter-Model]],
+  [#emph[La contre-noosphère] (édification sélective de #emph[Kusapo] à rebours du #emph[Geist] hégélien et de la #emph[Noosphère] de Teilhard)],
+  [#emph[The Anti-Noosphere] (#emph[Kusapo]'s verified Credit ledger vs. Hegel's #emph[Geist] and Teilhard's #emph[Noosphere])],
+
+  [#strong[OS Architecture of Kusapo]],
+  [#emph[L'Ingénieur en chef souverain : le méga-processus eschatologique et ses fils d'exécution (threads)]],
+  [#emph[Kusapo] as Sovereign Chief Engineer / OS mega-process & human execution "threads"],
+
+  [#strong[Failure of Historical Conservatism]],
+  [#emph[Le piège de Caton : le somnambulisme conservateur] (défense indistincte du fatras traditionnel)],
+  [The Cato Trap: Burkean conservative package-deal "sleepwalking"],
+
+  [#strong[Two Believer Vocations]],
+  [#emph[L'entrepreneur sacrificiel aux confins de Kusapo (modèle Ingalls)] et #emph[le rouage conscient au cœur du système]],
+  [Sacrificial frontier entrepreneur "at the edge of #emph[Kusapo]" (Ingalls family ants) vs. aware internal cog],
+
+  [#strong[Mammalian Cohesion Bond]],
+  [#emph[L'agapē désentimentalisée] (l'instinct de cohésion du troupeau de mammifères sociaux transfiguré par la grâce)],
+  [Unsentimental #emph[agape] (divinely repurposed social-mammal "sheep" cohesion instinct)],
+
+  [#strong[Sole Individual vs. Atomized Herd]],
+  [#emph[L'unique Individu véritable (monogenēs Kusapo)] face à #emph[la Légion d'atomes autolâtres]],
+  [The sole genuine individual (#emph[monogenēs Kusapo]) vs. Mark 5's Nietzschean "Legion"],
+)
